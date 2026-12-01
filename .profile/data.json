@@ -1,5 +1,5 @@
 {
- "key": "237623b8",
+ "key": "df65c115",
  "stars": 1,
  "contributions": 1388,
  "repos": 7,
@@ -114,9 +114,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
